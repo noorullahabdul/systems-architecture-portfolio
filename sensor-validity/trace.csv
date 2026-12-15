@@ -1,0 +1,7 @@
+case,now_ms,sample_ms,observed_valid
+fresh,1000,1000,1
+below,1099,1000,1
+boundary,1100,1000,1
+expired,1101,1000,0
+recovered,1120,1120,1
+future,1130,1131,0

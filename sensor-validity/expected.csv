@@ -1,0 +1,7 @@
+test,case,age_ms,expected_valid,observed_valid,result
+VAL-08,fresh,0,1,1,PASS
+VAL-08,below,99,1,1,PASS
+VAL-08,boundary,100,1,1,PASS
+VAL-08,expired,101,0,0,PASS
+VAL-08,recovered,0,1,1,PASS
+VAL-08,future,-1,0,0,PASS
